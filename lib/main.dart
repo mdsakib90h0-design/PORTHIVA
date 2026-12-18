@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 void main() {
-  runApp(const PorthivaApp());
+  runApp(const Porthilib/main.dartvaApp());
 }
 
 const navy = Color(0xFF101D35);
